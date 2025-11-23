@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "name": "Adam",
+        "age": 18,
+        "grade": "Group A",
+        "subjects": {
+            "Cyber Security": 20,
+            "Python": 20,
+            "IT": 20,
+            "Math": 20,
+            "English": 20
+        }
+    },
+    {
+        "id": 2,
+        "name": "Seif",
+        "age": 17,
+        "grade": "Group B",
+        "subjects": {
+            "Cyber Security": 0,
+            "Python": 0,
+            "IT": 0,
+            "Math": 0,
+            "English": 0
+        }
+    },
+    {
+        "id": 3,
+        "name": "Ahmed",
+        "age": 19,
+        "grade": "Group C",
+        "subjects": {
+            "Cyber Security": 0,
+            "Python": 0,
+            "IT": 0,
+            "Math": 0,
+            "English": 0
+        }
+    },
+    {
+        "id": 4,
+        "name": "Adam",
+        "age": 18,
+        "grade": "A",
+        "subjects": {
+            "Cyber Security": 20,
+            "Python": 18,
+            "IT": 13,
+            "Math": 19,
+            "English": 19
+        },
+        "username": "adamW"
+    },
+    {
+        "id": 5,
+        "name": "Ona",
+        "age": 16,
+        "grade": "O",
+        "subjects": {
+            "Cyber Security": 100,
+            "Python": 100,
+            "IT": 100,
+            "Math": 100,
+            "English": 100
+        }
+    }
+]
